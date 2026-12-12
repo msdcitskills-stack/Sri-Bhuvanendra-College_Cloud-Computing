@@ -1,0 +1,43 @@
+Step 1 – Install Docker Engine in the Ubuntu VM
+sudo apt update && sudo apt install -y docker.io docker-compose-v2
+sudo usermod -aG docker $USER && newgrp docker
+docker run --rm hello-world
+
+Step 2 – Run MinIO
+mkdir -p ~/minio-data
+docker run -d --name minio --restart unless-stopped \
+  -p 9000:9000 -p 9001:9001 -v ~/minio-data:/data \
+  -e MINIO_ROOT_USER=labadmin -e MINIO_ROOT_PASSWORD='Lab#Pass2026' \
+  quay.io/minio/minio server /data --console-address ":9001"
+docker ps
+
+Step 3 – Install the client and create the bucket
+curl -fsSLO https://dl.min.io/client/mc/release/linux-amd64/mc
+chmod +x mc && sudo mv mc /usr/local/bin/
+mc alias set lab http://localhost:9000 labadmin 'Lab#Pass2026'
+mc mb lab/clc-site
+
+Step 4 – Create the website files
+mkdir -p ~/site && cd ~/site
+cat > index.html <<'EOF'
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CLC Static Site</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><h1>Hosted on S3-compatible object storage</h1>
+<p>Learner: stu01 | Course: CLC-101</p></body></html>
+EOF
+cat > style.css <<'EOF'
+body { font-family: sans-serif; margin: 3rem; background: #f4f8fb; }
+h1 { color: #1f4e79; }
+EOF
+cat > error.html <<'EOF'
+<h1>404 - Page not found</h1>
+EOF
+
+Step 5 – Upload and make the bucket public-read
+mc cp --recursive ~/site/ lab/clc-site/
+mc ls lab/clc-site
+mc anonymous set download lab/clc-site
+mc anonymous get lab/clc-site
+curl -I http://localhost:9000/clc-site/index.html
+
