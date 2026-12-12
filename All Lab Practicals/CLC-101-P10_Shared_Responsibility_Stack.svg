@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#12304A">CLOUD SHARED RESPONSIBILITY MODEL</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial" font-size="15" fill="#526477">Who manages each layer? Customer responsibility decreases as services become more managed.</text>
+<rect x="55" y="135" width="235" height="48" rx="9" fill="#12304A"/><text x="172.5" y="165" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="white">ON-PREMISES</text>
+<rect x="340" y="135" width="235" height="48" rx="9" fill="#12304A"/><text x="457.5" y="165" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="white">IaaS</text>
+<rect x="625" y="135" width="235" height="48" rx="9" fill="#12304A"/><text x="742.5" y="165" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="white">PaaS</text>
+<rect x="910" y="135" width="235" height="48" rx="9" fill="#12304A"/><text x="1027.5" y="165" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="white">SaaS</text>
+<rect x="55" y="190" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="217" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Applications</text>
+<rect x="55" y="190" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="217" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="190" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="457.5" y="217" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="625" y="190" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="742.5" y="217" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="910" y="190" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="1027.5" y="217" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="55" y="242" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="269" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Data</text>
+<rect x="55" y="242" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="269" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="242" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="457.5" y="269" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="625" y="242" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="742.5" y="269" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="910" y="242" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="1027.5" y="269" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="55" y="294" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="321" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Runtime</text>
+<rect x="55" y="294" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="321" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="294" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="457.5" y="321" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="625" y="294" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="321" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="294" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="321" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="346" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="373" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Middleware</text>
+<rect x="55" y="346" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="373" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="346" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="457.5" y="373" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="625" y="346" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="373" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="346" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="373" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="398" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="425" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Operating system</text>
+<rect x="55" y="398" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="425" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="398" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="457.5" y="425" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="625" y="398" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="425" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="398" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="425" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="450" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="477" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Virtualization</text>
+<rect x="55" y="450" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="477" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="450" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="457.5" y="477" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="625" y="450" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="477" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="450" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="477" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="502" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="529" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Servers / compute</text>
+<rect x="55" y="502" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="529" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="502" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="457.5" y="529" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="625" y="502" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="529" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="502" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="529" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="554" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="581" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Storage</text>
+<rect x="55" y="554" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="581" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="554" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="457.5" y="581" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="625" y="554" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="581" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="554" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="581" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="55" y="606" width="235" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/><text x="70" y="633" font-family="Arial" font-size="13" font-weight="bold" fill="#24364B">Networking</text>
+<rect x="55" y="606" width="235" height="44" rx="7" fill="#DCEBFF" stroke="#B8C7D6"/><text x="172.5" y="633" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">CUSTOMER</text>
+<rect x="340" y="606" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="457.5" y="633" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="625" y="606" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="742.5" y="633" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="910" y="606" width="235" height="44" rx="7" fill="#DDF4E4" stroke="#B8C7D6"/><text x="1027.5" y="633" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#24364B">PROVIDER</text>
+<rect x="65" y="680" width="240" height="42" rx="8" fill="#DCEBFF" stroke="#8CB7E8"/><text x="185" y="706" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#24364B">Customer manages</text>
+<rect x="325" y="680" width="260" height="42" rx="8" fill="#DDF4E4" stroke="#8BC99A"/><text x="455" y="706" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#24364B">Cloud provider manages</text>
+<text x="610" y="694" font-family="Arial" font-size="12" fill="#526477">* SaaS customers manage access, configuration</text>
+<text x="610" y="712" font-family="Arial" font-size="12" fill="#526477">and information entered; provider runs the service.</text>
+</svg>

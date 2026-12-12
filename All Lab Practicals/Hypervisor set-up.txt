@@ -1,0 +1,13 @@
+Steps:
+Open Oracle VirtualBox
+Click Start Ubantu OS
+Open Terminal in Ubantu OS
+
+
+Type this CMD in the Terminal
+
+hostnamectl
+lscpu | grep -i hypervisor           # shows 'Hypervisor vendor: KVM'
+free -h
+lsblk
+ip -br a
